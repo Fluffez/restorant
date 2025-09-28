@@ -1,0 +1,32 @@
+# Sistem Dosyaları
+.DS_Store
+Thumbs.db
+
+# IDE Dosyaları
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Bağımlılıklar
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Derleme Çıktıları
+dist/
+build/
+
+# Log Dosyaları
+*.log
+
+# Güvenlik
+.env
+*.pem
+*.key
+
+# Geçici Dosyalar
+*.tmp
+*.bak
+*.swp
+*~

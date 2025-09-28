@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Menü - Sunrise Kahvaltı Evi</title>
+    <link rel="stylesheet" href="menu-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="menu-container">
+        <!-- Header -->
+        <header class="menu-header">
+            <div class="logo">
+                <i class="fas fa-sun sunrise-icon"></i>
+                <h1>Sunrise</h1>
+            </div>
+        </header>
+
+        <!-- Menu Categories -->
+        <nav class="menu-nav">
+            <button class="category-btn active" data-category="kahvalti">Kahvaltı</button>
+            <button class="category-btn" data-category="icecekler">İçecekler</button>
+            <button class="category-btn" data-category="tatlilar">Tatlılar</button>
+            <button class="category-btn" data-category="ekstralar">Ekstralar</button>
+        </nav>
+
+        <!-- Kahvaltı Kategorisi -->
+        <section class="menu-category active" id="kahvalti">
+            <h2 class="category-title">
+                <i class="fas fa-utensils"></i>
+                Kahvaltı Menümüz
+            </h2>
+            
+            <div class="menu-section">
+                <h3>Serpme Kahvaltılar</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Klasik Serpme Kahvaltı</h4>
+                            <span class="price">₺65</span>
+                        </div>
+                        <p class="description">Beyaz peynir, kaşar peyniri, tereyağı, bal, reçel, zeytin çeşitleri, domates, salatalık, yeşillik, simit</p>
+                        <div class="tags">
+                            <span class="tag vegetarian">Vejetaryen</span>
+                            <span class="tag popular">Popüler</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Özel Serpme Kahvaltı</h4>
+                            <span class="price">₺95</span>
+                        </div>
+                        <p class="description">Premium peynir çeşitleri, sucuklu omlet, börek, ev yapımı reçel, organik bal, özel zeytin karışımı, taze meyve</p>
+                        <div class="tags">
+                            <span class="tag premium">Premium</span>
+                            <span class="tag chef-special">Şef Önerisi</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>VIP Serpme Kahvaltı</h4>
+                            <span class="price">₺120</span>
+                        </div>
+                        <p class="description">İthal peynirler, İspanyol jamonu, avokado, somon füme, truflü tereyağı, organik ürünler, özel çay servisi</p>
+                        <div class="tags">
+                            <span class="tag luxury">Lüks</span>
+                            <span class="tag limited">Sınırlı</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section">
+                <h3>Özel Tabaklar</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Menemen</h4>
+                            <span class="price">₺35</span>
+                        </div>
+                        <p class="description">Taze domates, biber, soğan ile hazırlanan geleneksel menemen</p>
+                        <div class="tags">
+                            <span class="tag vegetarian">Vejetaryen</span>
+                            <span class="tag traditional">Geleneksel</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Sucuklu Yumurta</h4>
+                            <span class="price">₺40</span>
+                        </div>
+                        <p class="description">Kaliteli sucuk ile pişirilmiş çırpılmış yumurta</p>
+                        <div class="tags">
+                            <span class="tag popular">Popüler</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Avokado Toast</h4>
+                            <span class="price">₺45</span>
+                        </div>
+                        <p class="description">Tam buğday ekmeği üzerinde ezilmiş avokado, poşe yumurta, cherry domates</p>
+                        <div class="tags">
+                            <span class="tag healthy">Sağlıklı</span>
+                            <span class="tag instagram">Instagram</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Fit Kahvaltı Tabağı</h4>
+                            <span class="price">₺55</span>
+                        </div>
+                        <p class="description">Protein omlet, avokado, cottage cheese, ceviz, kuru meyve, yeşillik</p>
+                        <div class="tags">
+                            <span class="tag healthy">Sağlıklı</span>
+                            <span class="tag protein">Protein</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section">
+                <h3>Çocuk Menüsü</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Minik Kahvaltı</h4>
+                            <span class="price">₺30</span>
+                        </div>
+                        <p class="description">Çocuk dostu porsiyonlarda peynir, tereyağı, bal, omlet, meyve</p>
+                        <div class="tags">
+                            <span class="tag kids">Çocuk</span>
+                            <span class="tag healthy">Sağlıklı</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Pankek</h4>
+                            <span class="price">₺25</span>
+                        </div>
+                        <p class="description">3 adet mini pankek, meyve parçaları, akçaağaç şurubu</p>
+                        <div class="tags">
+                            <span class="tag kids">Çocuk</span>
+                            <span class="tag sweet">Tatlı</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İçecekler Kategorisi -->
+        <section class="menu-category" id="icecekler">
+            <h2 class="category-title">
+                <i class="fas fa-coffee"></i>
+                İçecekler
+            </h2>
+            
+            <div class="menu-section">
+                <h3>Sıcak İçecekler</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Türk Çayı</h4>
+                            <span class="price">₺8</span>
+                        </div>
+                        <p class="description">Geleneksel demleme Türk çayı, sınırsız ikram</p>
+                        <div class="tags">
+                            <span class="tag traditional">Geleneksel</span>
+                            <span class="tag unlimited">Sınırsız</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Türk Kahvesi</h4>
+                            <span class="price">₺15</span>
+                        </div>
+                        <p class="description">Özel harman Türk kahvesi, lokumlu</p>
+                        <div class="tags">
+                            <span class="tag traditional">Geleneksel</span>
+                            <span class="tag authentic">Otantik</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Espresso</h4>
+                            <span class="price">₺18</span>
+                        </div>
+                        <p class="description">İtalyan tarzı espresso</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Cappuccino</h4>
+                            <span class="price">₺22</span>
+                        </div>
+                        <p class="description">Kremalı cappuccino, latte art ile</p>
+                        <div class="tags">
+                            <span class="tag popular">Popüler</span>
+                            <span class="tag instagram">Instagram</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Bitki Çayları</h4>
+                            <span class="price">₺12</span>
+                        </div>
+                        <p class="description">Papatya, nane-limon, kuşburnu, ada çayı seçenekleri</p>
+                        <div class="tags">
+                            <span class="tag healthy">Sağlıklı</span>
+                            <span class="tag natural">Doğal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section">
+                <h3>Soğuk İçecekler</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Taze Sıkılmış Portakal Suyu</h4>
+                            <span class="price">₺20</span>
+                        </div>
+                        <p class="description">Günlük sıkılmış taze portakal suyu</p>
+                        <div class="tags">
+                            <span class="tag fresh">Taze</span>
+                            <span class="tag healthy">Sağlıklı</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Smoothie Çeşitleri</h4>
+                            <span class="price">₺25</span>
+                        </div>
+                        <p class="description">Muz-çilek, mango-ananas, yeşil detoks smoothie seçenekleri</p>
+                        <div class="tags">
+                            <span class="tag healthy">Sağlıklı</span>
+                            <span class="tag detox">Detoks</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Ayran</h4>
+                            <span class="price">₺12</span>
+                        </div>
+                        <p class="description">Ev yapımı geleneksel ayran</p>
+                        <div class="tags">
+                            <span class="tag traditional">Geleneksel</span>
+                            <span class="tag homemade">Ev Yapımı</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tatlılar Kategorisi -->
+        <section class="menu-category" id="tatlilar">
+            <h2 class="category-title">
+                <i class="fas fa-birthday-cake"></i>
+                Tatlılar
+            </h2>
+            
+            <div class="menu-section">
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Ev Yapımı Sütlaç</h4>
+                            <span class="price">₺18</span>
+                        </div>
+                        <p class="description">Geleneksel tarif ile hazırlanan ev sütlacı</p>
+                        <div class="tags">
+                            <span class="tag traditional">Geleneksel</span>
+                            <span class="tag homemade">Ev Yapımı</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Profiterol</h4>
+                            <span class="price">₺22</span>
+                        </div>
+                        <p class="description">Çikolata soslu profiterol</p>
+                        <div class="tags">
+                            <span class="tag popular">Popüler</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Tiramisu</h4>
+                            <span class="price">₺25</span>
+                        </div>
+                        <p class="description">İtalyan tarzı tiramisu</p>
+                        <div class="tags">
+                            <span class="tag premium">Premium</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Mevsim Meyveli Tart</h4>
+                            <span class="price">₺20</span>
+                        </div>
+                        <p class="description">Sezonun en taze meyveleri ile hazırlanan tart</p>
+                        <div class="tags">
+                            <span class="tag seasonal">Mevsimlik</span>
+                            <span class="tag fresh">Taze</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ekstralar Kategorisi -->
+        <section class="menu-category" id="ekstralar">
+            <h2 class="category-title">
+                <i class="fas fa-plus"></i>
+                Ekstralar
+            </h2>
+            
+            <div class="menu-section">
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Ek Yumurta</h4>
+                            <span class="price">₺8</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Ek Peynir (100gr)</h4>
+                            <span class="price">₺15</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Avokado</h4>
+                            <span class="price">₺12</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Somon Füme (50gr)</h4>
+                            <span class="price">₺25</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Ek Ekmek</h4>
+                            <span class="price">₺5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Info -->
+        <footer class="menu-footer">
+            <div class="footer-info">
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +90 212 555 0123</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Merkez Mah. Kahvaltı Sok. No:15</p>
+                </div>
+                <div class="hours">
+                    <p><i class="fas fa-clock"></i> 06:00 - 24:00 (Her gün açık)</p>
+                </div>
+            </div>
+            <div class="allergen-info">
+                <small>
+                    <i class="fas fa-info-circle"></i>
+                    Alerji uyarısı: Menümüzde gluten, süt ürünleri, yumurta ve kuruyemiş içeren ürünler bulunmaktadır. 
+                    Alerji bildiriminizi garsonumuzla paylaşınız.
+                </small>
+            </div>
+            <div class="back-to-main">
+                <a href="index.html" class="btn-back">
+                    <i class="fas fa-arrow-left"></i>
+                    Ana Sayfaya Dön
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="menu-script.js"></script>
+</body>
+</html>

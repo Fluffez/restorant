@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervasyon - Sunrise Kahvaltı Evi</title>
+    <link rel="stylesheet" href="reservation-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="reservation-container">
+        <!-- Header -->
+        <header class="reservation-header">
+            <div class="logo">
+                <i class="fas fa-sun sunrise-icon"></i>
+                <h1>Sunrise</h1>
+                <p>Rezervasyon</p>
+            </div>
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Ana Sayfaya Dön
+            </a>
+        </header>
+
+        <!-- Main Content -->
+        <main class="reservation-main">
+            <div class="reservation-content">
+                <div class="intro-section">
+                    <h2>Rezervasyon Yapın</h2>
+                    <p>Güne en güzel başlangıç için yerinizi ayırtın. Size özel hazırladığımız kahvaltı deneyimini kaçırmayın!</p>
+                </div>
+
+                <!-- Reservation Form -->
+                <div class="form-section">
+                    <form id="reservation-form" class="reservation-form">
+                        <div class="form-header">
+                            <h3>
+                                <i class="fas fa-calendar-plus"></i>
+                                Rezervasyon Bilgileri
+                            </h3>
+                        </div>
+
+                        <div class="form-body">
+                            <div class="form-group">
+                                <label for="name">Ad Soyad *</label>
+                                <input type="text" id="name" name="name" required maxlength="50">
+                                <small class="form-help">Rezervasyon sahibinin tam adı</small>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Telefon *</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="0 555 555 55 55" required>
+                                    <small class="form-help">0 555 555 55 55 formatında</small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">E-posta</label>
+                                    <input type="email" id="email" name="email" maxlength="100">
+                                    <small class="form-help">Onay maili için</small>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Tarih *</label>
+                                    <input type="date" id="date" name="date" required>
+                                    <small class="form-help">Rezervasyon tarihi</small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="time">Saat *</label>
+                                    <select id="time" name="time" required>
+                                        <option value="">Saat Seçin</option>
+                                        <optgroup label="Sabah">
+                                            <option value="07:00">07:00</option>
+                                            <option value="08:00">08:00</option>
+                                            <option value="09:00">09:00</option>
+                                            <option value="10:00">10:00</option>
+                                            <option value="11:00">11:00</option>
+                                        </optgroup>
+                                        <optgroup label="Öğle">
+                                            <option value="12:00">12:00</option>
+                                            <option value="13:00">13:00</option>
+                                            <option value="14:00">14:00</option>
+                                            <option value="15:00">15:00</option>
+                                        </optgroup>
+                                        <optgroup label="Akşam">
+                                            <option value="16:00">16:00</option>
+                                            <option value="17:00">17:00</option>
+                                            <option value="18:00">18:00</option>
+                                            <option value="19:00">19:00</option>
+                                            <option value="20:00">20:00</option>
+                                            <option value="21:00">21:00</option>
+                                            <option value="22:00">22:00</option>
+                                        </optgroup>
+                                    </select>
+                                    <small class="form-help">Tercih ettiğiniz saat</small>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guests">Kişi Sayısı *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Kişi Sayısını Seçin</option>
+                                    <option value="1">1 Kişi</option>
+                                    <option value="2">2 Kişi</option>
+                                    <option value="3">3 Kişi</option>
+                                    <option value="4">4 Kişi</option>
+                                    <option value="5">5 Kişi</option>
+                                    <option value="6">6 Kişi</option>
+                                    <option value="7">7 Kişi</option>
+                                    <option value="8">8 Kişi</option>
+                                    <option value="8+">8+ Kişi (Büyük grup için arayın)</option>
+                                </select>
+                                <small class="form-help">Kaç kişi olacaksınız?</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="notes">Özel İstek / Not</label>
+                                <textarea id="notes" name="notes" rows="4" placeholder="Özel isteklerinizi, alerji bilgilerinizi veya diğer notlarınızı yazabilirsiniz..." maxlength="500"></textarea>
+                                <small class="form-help">Doğum günü, yıldönümü vb. özel durumlar için</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    <a href="#" class="terms-link">Rezervasyon koşullarını</a> okudum ve kabul ediyorum *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-calendar-check"></i>
+                                Rezervasyon Yap
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Success Message -->
+                <div id="success-message" class="success-message" style="display: none;">
+                    <div class="success-content">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Rezervasyonunuz Alındı!</h3>
+                        <p>Rezervasyon talebiniz başarıyla iletildi. En kısa sürede size dönüş yapacağız.</p>
+                        <div class="success-actions">
+                            <a href="index.html" class="btn-home">
+                                <i class="fas fa-home"></i>
+                                Ana Sayfa
+                            </a>
+                            <button onclick="newReservation()" class="btn-new">
+                                <i class="fas fa-plus"></i>
+                                Yeni Rezervasyon
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="reservation-footer">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <h4>İletişim Bilgileri</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Merkez Mahallesi, Kahvaltı Sokak No:15, İstanbul</p>
+                    <p><i class="fas fa-phone"></i> +90 212 555 0123</p>
+                    <p><i class="fas fa-envelope"></i> info@sunrisekahvalti.com</p>
+                </div>
+                <div class="quick-links">
+                    <h4>Hızlı Linkler</h4>
+                    <a href="index.html">Ana Sayfa</a>
+                    <a href="menu.html">Menü</a>
+                    <a href="qr-code.html">QR Kod</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sunrise Kahvaltı Evi. Tüm hakları saklıdır.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="reservation-script.js"></script>
+</body>
+</html>
